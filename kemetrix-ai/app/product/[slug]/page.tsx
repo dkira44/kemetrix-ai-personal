@@ -7,6 +7,7 @@ import { Footer } from "@/components/Footer";
 import { SecurityBadge } from "@/components/SecurityBadge";
 import { AccessBanner } from "@/components/AccessBanner";
 import { Button } from "@/components/ui/button";
+import { PromptCopyButton } from "@/components/client/PromptCopyButton";
 import { getProductBySlug } from "@/lib/data";
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
@@ -109,12 +110,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
                           <div key={i} className="rounded-md border bg-neutral-50 p-3 text-sm">
                             <div className="mb-2 font-medium">Sample {i + 1}</div>
                             <pre className="whitespace-pre-wrap">{p}</pre>
-                            <button
-                              className="mt-2 text-xs underline"
-                              onClick={() => navigator.clipboard.writeText(p)}
-                            >
-                              Copy to clipboard
-                            </button>
+                            <PromptCopyButton text={p} />
                           </div>
                         ))}
                       </div>

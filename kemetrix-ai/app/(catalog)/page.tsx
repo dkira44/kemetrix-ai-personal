@@ -1,7 +1,7 @@
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Suspense } from "react";
-import { CatalogClient } from "./product-catalog-client";
+import { CatalogClient } from "@/components/client/product-catalog-client";
 import { getUniqueCategories, getUniqueUseCases } from "@/lib/data";
 
 export const dynamic = "force-static";

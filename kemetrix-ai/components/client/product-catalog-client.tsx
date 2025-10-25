@@ -3,7 +3,7 @@
 import useSWR from "swr";
 import { useCallback, useMemo, useState } from "react";
 import { ProductCard } from "@/components/ProductCard";
-import { ProductFilters, type Filters } from "@/components/ProductFilters";
+import { ProductFilters, type Filters } from "@/components/client/ProductFilters";
 import type { Product } from "@/lib/types";
 
 const fetcher = (url: string) => fetch(url).then((r) => r.json());
